@@ -38,7 +38,7 @@ if __name__ == '__main__':
 
             # Validation of the guess
             if not guess.isalpha():
-                print('Enter only a LETTER')
+                print('Enter only 1 LETTER')
                 continue
             elif len(guess) > 1:
                 print('Enter only a SINGLE letter')
