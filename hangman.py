@@ -44,7 +44,7 @@ if __name__ == '__main__':
                 print('Enter only a SINGLE letter')
                 continue
             elif guess in letterGuessed:
-                print('You have already guessed that letter')
+                print('You have already guessed that correct letter')
                 continue
 
             # If letter is guessed correctly
